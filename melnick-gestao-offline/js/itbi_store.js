@@ -1,0 +1,1 @@
+(()=>{const a=window.APP_CONFIG,s=a.SUPABASE_URL+"/storage/v1/object/authenticated/itbi/",i=async()=>{let e=a.SUPABASE_ANON_KEY;try{const{data:t}=await window.__tm.sb.auth.getSession();t&&t.session&&(e=t.session.access_token)}catch{}return{Authorization:"Bearer "+e,apikey:a.SUPABASE_ANON_KEY}};window.ItbiStore={fetch:async(e,t={})=>fetch(s+e,{...t,headers:await i()})}})();

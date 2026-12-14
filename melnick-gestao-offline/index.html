@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TM – Terrenos Melnick</title>
+<meta name="description" content="Novos Negócios — Melnick.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TM">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="css/leaflet.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div id="loading" class="loading">Carregando…</div>
+
+<!-- Login -->
+<section id="auth" class="auth hidden">
+  <div class="auth-hero">
+    <img class="logo" src="assets/logo-branca.svg" alt="Melnick">
+    <div>
+      <h1>Novos Negócios</h1>
+    </div>
+    <img class="sol" src="assets/sol.svg" alt="">
+  </div>
+  <div class="auth-form">
+    <form class="auth-card" id="authForm" novalidate>
+      <h2 id="authTitle">Entrar</h2>
+      <p class="sub" id="authSub">Use seu e-mail corporativo.</p>
+      <div id="authMsg"></div>
+      <div class="field" id="fNome" hidden>
+        <label for="aNome">Nome</label>
+        <input class="input" id="aNome" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="aEmail">E-mail</label>
+        <input class="input" id="aEmail" type="email" autocomplete="email" required>
+      </div>
+      <div class="field" id="fSenha">
+        <label for="aSenha">Senha</label>
+        <input class="input" id="aSenha" type="password" autocomplete="current-password" minlength="8">
+      </div>
+      <button class="btn block" id="authBtn" type="submit">Entrar</button>
+      <div class="auth-links">
+        <button type="button" class="link" id="lnkAlt">Criar conta</button>
+        <button type="button" class="link" id="lnkReset">Esqueci a senha</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- App -->
+<div id="app" class="app hidden">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><img src="assets/logo-branca.svg" alt="Melnick"></div>
+    <nav class="nav" id="nav" aria-label="Navegação"></nav>
+    <div class="side-foot" id="sideFoot"></div>
+  </aside>
+  <button class="present-exit" data-act="present-off" aria-label="Sair da tela cheia"><span class="i" aria-hidden="true">✕</span><span class="t">Sair da tela cheia</span></button>
+  <div class="sb-back" data-act="menu" aria-hidden="true"></div>
+  <nav class="tabbar" id="tabbar" aria-label="Navegação principal"></nav>
+  <main class="main">
+    <div class="topbar" id="topbar"></div>
+    <div class="tabs hidden" id="tabs" role="tablist"></div>
+    <div class="toolbar hidden" id="toolbar"></div>
+    <div class="content" id="content"></div>
+  </main>
+</div>
+
+<div id="overlayRoot"></div>
+
+<script src="js/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/itbi_store.js"></script>
+<script src="js/erros.js"></script>
+<script src="js/leaflet.js"></script>
+<script src="js/jszip.min.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/polyclip.js"></script>
+<script src="js/geoedit.js"></script>
+<script src="js/urbano.js"></script>
+<script src="js/itbi.js"></script>
+<script src="js/xlsx.js"></script>
+<script src="js/wayback.js"></script>
+<script src="js/app.js"></script>
+<script src="js/landbank.js"></script>
+<script src="js/negocio_forms.js"></script>
+<script src="js/negocio.js"></script>
+<script src="js/itbi_build.js"></script>
+<script src="js/itbi_up.js"></script>
+<script src="js/clipper.js"></script>
+<script src="js/vagas.js"></script>
+<script src="js/loteamento.js"></script>
+<script src="js/projeto.js"></script>
+<script src="js/preco_up.js"></script>
+<script src="js/mercado.js"></script>
+<script src="js/poa_auto.js"></script>
+<script src="js/pwa.js"></script>
+</body>
+</html>
