@@ -1,1 +1,4 @@
-(()=>{const t=new Set;let i=0;const c=()=>window.__tm;async function a(e,s,d){try{const r=c();if(!r||!r.sb||i>=5)return;const o=e+"|"+String(s).slice(0,120);if(t.has(o))return;t.add(o),i++;const{data:n}=await r.sb.auth.getSession();if(!n||!n.session)return;await r.sb.from("erros_app").insert({usuario:n.session.user&&n.session.user.email||null,rota:location.hash.slice(0,200),origem:e,mensagem:String(s).slice(0,500),pilha:String(d||"").slice(0,1500),versao_site:window.APP_CONFIG&&window.APP_CONFIG.VERSAO||"",agente:navigator.userAgent.slice(0,200)})}catch{}}window.addEventListener("error",e=>{e.message&&/ResizeObserver|Script error/i.test(e.message)||a("erro",e.message||"erro",e.error&&e.error.stack)}),window.addEventListener("unhandledrejection",e=>{const s=e.reason;a("promessa",s&&s.message||String(s),s&&s.stack)})})();
+// Cópia offline: relatório de erros DESATIVADO de propósito.
+// No site original, este arquivo enviava cada erro (e-mail, rota e navegador)
+// para a tabela "erros_app" do Supabase. Aqui ele é um no-op, para que o uso
+// local não reporte nada ao backend. O resto do app permanece idêntico.
